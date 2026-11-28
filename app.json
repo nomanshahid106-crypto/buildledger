@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "BuildLedger",
+    "slug": "buildledger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": { "resizeMode": "contain", "backgroundColor": "#0F3D2E" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.buildledger.app" },
+    "android": { "package": "com.buildledger.app", "adaptiveIcon": { "backgroundColor": "#0F3D2E" } },
+    "web": { "favicon": "./assets/favicon.png" }
+  }
+}

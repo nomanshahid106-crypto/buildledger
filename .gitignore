@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+*.log
+.DS_Store
+.env*.local
+eas.json
+
+# Binary icon assets are kept locally (not in snapshot push)
+assets/*.png
